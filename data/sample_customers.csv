@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,phone,date_of_birth,ssn_hash,account_open_date,customer_type,risk_rating,kyc_status,address_line1,city,state,zip_code,country
+C00001,Danielle,Johnson,john21@example.net,001-581-896-,1960-02-17,369fee237a5c1e64,2023-06-29,Individual,Low,Verified,65423 Garcia Light,West Melanieview,AS,06196,USA
+C00002,Jessica,Herrera,smiller@example.net,+1-659-931-0,1988-05-21,348a3aa0801c25ee,2022-07-05,Individual,Low,Verified,3419 Amanda Gardens Apt. 764,Lake Mark,WI,07832,USA
+C00003,Jeremy,Johnson,richard13@example.net,001-653-876-,2006-03-23,3b314d1abed1f700,2024-03-15,Individual,Low,Pending,87101 Courtney Turnpike,Carlsonfurt,MS,78605,USA
+C00004,Wendy,Rice,frazierdanny@example.net,001-645-514-,1955-07-12,db18839c0a0b0635,2022-07-01,Individual,Low,Verified,570 Sarah Wells,Johnbury,FM,74865,USA
+C00005,Stacey,Miller,wcabrera@example.net,001-822-778-,1974-12-10,40740ec9dfa6ff8c,2024-12-18,Individual,Low,Verified,31509 Brianna Avenue,Lake Crystalbury,CA,04618,USA
+C00006,Michele,Jones,joshuawashington@example.net,(399)873-763,1969-03-28,00c6a81aef67048b,2025-02-04,Individual,High,Verified,106 Mcbride Coves,East James,NV,18874,USA
+C00007,Robert,Ramirez,nancyjones@example.net,908-501-3267,2003-12-20,f24ba36d4162157e,2021-08-16,Business,Medium,Verified,0647 Henderson Street,Mooreport,IL,08166,USA
+C00008,Beth,Daniels,brian97@example.net,220.381.2191,1973-08-27,28ff7c4f0113f5d2,2025-12-07,Individual,High,Verified,3534 Anderson Rue Suite 751,South Christineshire,CT,10103,USA
+C00009,Amanda,Wagner,sarahibarra@example.org,(442)678-498,1952-12-24,157f62fd0bad5b4b,2025-10-30,Individual,Low,Verified,4935 Grace Walk,Williamview,MH,07159,USA
+C00010,Christopher,Henderson,bradley52@example.net,727-486-8011,1974-05-17,c107085aa6bf1db6,2023-09-30,Individual,Low,Verified,53315 Dickson Summit Apt. 322,Johnsonmouth,WY,54465,USA
+C00011,  Leah  ,Shields,josephcobb@example.org,(707)633-754,2003-12-12,b5101dcae64859e3,2023-07-02,Business,Low,Verified,868 Crosby Crescent Suite 294,North Candacestad,VA,41615,USA
+C00012,Samuel,Joyce,cruzbarbara@example.com,7607883561,1990-04-09,6a8ef552911f0cd5,2023-09-06,Individual,Medium,Verified,656 Spencer Fields Suite 629,Richardtown,ME,38107,USA
+C00013,Jason,Floyd,steven73@example.net,221.248.9513,1961-10-15,64f633f8d47bfb6e,2021-09-29,Business,Low,Pending,9367 Sanchez Shoal Apt. 163,Port Susan,NC,61390,USA
+C00014,Brent,Wright,bryantlaurie@example.net,589.657.9868,1997-03-29,ff7795fba2ee2484,2025-03-31,Individual,Medium,Verified,7143 Rogers Plains,East Edwardfurt,UT,20529,USA
+C00015,Jasmine,Brown,drivera@example.com,2367690967,1965-06-13,cad699403b3d00fd,2024-09-08,Individual,Low,Verified,3467 Paul Skyway,Ramseymouth,PW,17229,USA
+C00016,Tina,Ferguson,qvargas@example.org,562-972-0465,1967-05-15,f04f3cd770b46218,2024-05-07,Individual,Medium,Verified,4170 Zoe Keys Apt. 100,East Mary,RI,20474,USA
+C00017,John,Wells,elliottjeffery@example.net,852-899-1241,1993-10-13,11cb9a91c932738e,2023-03-11,Individual,Low,Pending,491 Michael Meadow,Caseymouth,AL,55558,USA
+C00018,Lynn,Garcia,cynthia72@example.com,(684)798-776,2003-02-01,885ac28e7e4fc55f,2021-11-11,Individual,High,Verified,3799 Rogers Park Suite 273,Laurenmouth,KY,78640,USA
+C00019,Jacqueline,Hill,blackjames@example.org,001-567-683-,1990-04-23,41c6a5d6a6daa9eb,2025-02-24,Individual,Medium,Verified,8557 Parker Fort Apt. 351,East Javier,NJ,36742,USA
+C00020,Jenny,Bray,tina34@example.org,(924)308-240,2004-07-07,75963af3fd955168,2023-07-18,Individual,Medium,Verified,7520 Everett Neck Apt. 167,New Crystalton,FL,20056,USA
